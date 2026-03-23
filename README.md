@@ -1,0 +1,2 @@
+# threads_PrivacyPolicy
+threadsのプライバシーポリシーです。
